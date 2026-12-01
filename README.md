@@ -170,9 +170,9 @@ cat >> README.md <<'EOF'
 
 ### Comparação dos modelos — conjunto de teste
 
-![Comparação dos modelos](imagens/comparacao-modelos.png)
+![Comparação dos modelos](images/comparação-modelos.png)
 
 ### Matrizes de confusão — conjunto de teste
 
-![Matrizes de confusão](imagens/matriz-confusao-modelos.png)
+![Matrizes de confusão](images/matriz-confusao-modelos.png)
 EOF
