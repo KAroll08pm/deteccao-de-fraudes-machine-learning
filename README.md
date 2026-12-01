@@ -164,13 +164,12 @@ execute novamente o notebook e atualize os resultados documentados.
 **Carolina** --- Projeto de estudo em Ciência de Dados e Machine
 Learning.
 
-cat >> README.md <<'EOF'
 
 ## 📊 Resultados dos modelos
 
 ### Comparação dos modelos — conjunto de teste
 
-![Comparação dos modelos](images/comparação-modelos.png)
+![Comparação dos modelos](images/comparacao-modelos.png)
 
 ### Matrizes de confusão — conjunto de teste
 
